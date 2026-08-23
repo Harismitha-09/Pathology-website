@@ -227,7 +227,7 @@ Website of Pathology/
 │   ├── thyroid_and_endocrine_guide.txt
 │   ├── liver_and_kidney_function_guide.txt
 │   └── phlebotomy_and_specimen_handling.txt
-# ├── uploads/                        # Local folder for user-uploaded files (not tracked by Git)
+ ├── uploads/                        # Local folder for user-uploaded files (not tracked by Git)
 │
 ├── templates/
 │   └── index.html                  # Flask Jinja2 Template (Portal + AI Assistant)
