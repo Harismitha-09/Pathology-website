@@ -1,0 +1,20 @@
+# PHLEBOTOMY, SPECIMEN HANDLING & QUALITY ASSURANCE PROTOCOLS
+
+## 1. Vacutainer Tube Color Codes and Additives
+- **Lavender / Purple Top (K2/K3 EDTA)**: Anticoagulant that chelates calcium. Used for Complete Blood Count (CBC), ESR, HbA1c, Blood grouping, and Molecular PCR. Invert gently 8-10 times.
+- **Gold / Red Top (SST - Serum Separator Tube with Clot Activator & Gel)**: Used for Clinical Biochemistry, Lipid profiles, Thyroid panels, Liver/Kidney profiles, Immunology, Serology. Allow 30 min clot time before centrifugation.
+- **Grey Top (Sodium Fluoride / Potassium Oxalate)**: Glycolysis inhibitor. Mandatory for Fasting Blood Sugar (FBS), Postprandial Blood Sugar (PPBS), and Oral Glucose Tolerance Test (OGTT).
+- **Light Blue Top (3.2% Sodium Citrate)**: Used for Coagulation profiles (PT/INR, APTT, D-Dimer). Blood-to-anticoagulant ratio must be strictly 9:1.
+
+## 2. Order of Draw (CLSI Standards)
+1. Blood Culture bottles (Sterile)
+2. Light Blue (Citrate)
+3. Gold / Red / SST (Serum)
+4. Green (Heparin)
+5. Lavender / Purple (EDTA)
+6. Grey (Fluoride/Oxalate)
+
+## 3. Pre-Analytical Error Prevention
+- Avoid prolonged tourniquet application (> 1 minute) to prevent hemoconcentration and falsely elevated potassium, calcium, and protein.
+- Prevent hemolysis (rupture of erythrocytes) caused by excessive suction, shaking tubes vigorously, or forcing blood through narrow needles. Hemolysis falsely elevates Serum Potassium (K+), SGOT/AST, and LDH.
+- Maintain cold-chain storage (2°C - 8°C) during phlebotomist sample transport to the main clinical laboratory.

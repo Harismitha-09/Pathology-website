@@ -1,0 +1,25 @@
+# LIVER & KIDNEY FUNCTION CLINICAL INTERPRETATION GUIDE
+
+## 1. Liver Function Tests (LFT / Hepatic Panel)
+- **Total Bilirubin**: 0.2 - 1.2 mg/dL.
+  - Direct (Conjugated) Bilirubin: 0.0 - 0.3 mg/dL. Elevated in biliary obstruction, cholestasis, hepatitis.
+  - Indirect (Unconjugated) Bilirubin: 0.2 - 0.8 mg/dL. Elevated in hemolysis (hemolytic anemia) and Gilbert's syndrome.
+- **SGOT / AST (Aspartate Aminotransferase)**: 10 - 40 U/L. Present in liver, cardiac muscle, skeletal muscle.
+- **SGPT / ALT (Alanine Aminotransferase)**: 7 - 56 U/L. Highly specific for hepatocellular injury.
+  - *De Ritis Ratio (AST/ALT)*: Ratio > 2.0 suggests alcoholic liver disease. Ratio < 1.0 commonly seen in viral hepatitis and non-alcoholic fatty liver disease (NAFLD).
+- **Alkaline Phosphatase (ALP)**: 44 - 147 U/L. Elevated in cholestasis, biliary duct obstruction, bone metastasis, Paget's disease, and physiological growth in children.
+- **Gamma-Glutamyl Transferase (GGT)**: 9 - 48 U/L. Helps differentiate hepatic vs bone origin of elevated ALP (GGT is normal in bone disease).
+- **Total Protein (6.0 - 8.3 g/dL) & Serum Albumin (3.5 - 5.2 g/dL)**: Indicators of chronic hepatic synthetic capacity and nutritional status.
+
+## 2. Kidney / Renal Function Tests (KFT / RFT)
+- **Serum Creatinine**:
+  - Adult Males: 0.7 - 1.3 mg/dL
+  - Adult Females: 0.6 - 1.1 mg/dL
+  - *Clinical Significance*: Reliable indicator of glomerular filtration rate (GFR). Elevated in acute kidney injury (AKI) and chronic kidney disease (CKD).
+- **Blood Urea Nitrogen (BUN)**: 7.0 - 20.0 mg/dL.
+  - BUN/Creatinine Ratio > 20:1 suggests prerenal azotemia (dehydration, congestive heart failure, upper GI bleed).
+  - BUN/Creatinine Ratio 10-15:1 indicates intrinsic renal disease (acute tubular necrosis, glomerulonephritis).
+- **Serum Uric Acid**: 3.5 - 7.2 mg/dL. Elevated in gout, hyperuricemia, renal failure, and rapid tumor lysis syndrome.
+- **Electrolytes (Sodium, Potassium, Chloride)**:
+  - Sodium (Na+): 136 - 145 mmol/L (Hyponatremia / Hypernatremia)
+  - Potassium (K+): 3.5 - 5.1 mmol/L (Hypokalemia / Hyperkalemia - critical for cardiac rhythm stability)

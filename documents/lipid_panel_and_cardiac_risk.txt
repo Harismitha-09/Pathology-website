@@ -1,0 +1,32 @@
+# LIPID PROFILE & CARDIOVASCULAR RISK EVALUATION
+
+## 1. Overview of Lipid Testing
+A lipid panel is a standard biochemical blood test used to assess cardiovascular risk, atherogenic dyslipidemia, and metabolic syndrome.
+
+## 2. Fasting Instructions
+- Standard fasting protocol: **10 to 12 hours overnight fasting** (water permitted; alcohol and high-fat meals avoided for 24 hours prior).
+- Non-fasting lipid testing is acceptable for routine initial screening of Total Cholesterol and HDL, but fasting is mandatory for accurate Triglyceride and LDL calculation via the Friedewald equation.
+
+## 3. Lipid Parameters and Target Cut-offs (NCEP ATP III Guidelines)
+- **Total Cholesterol**:
+  - Desirable: < 200 mg/dL
+  - Borderline High: 200 - 239 mg/dL
+  - High: >= 240 mg/dL
+- **High-Density Lipoprotein (HDL) - "Good" Cholesterol**:
+  - Major cardioprotective lipoprotein involved in reverse cholesterol transport.
+  - Low (High Risk): < 40 mg/dL (Males), < 50 mg/dL (Females)
+  - Optimal / Protective: >= 60 mg/dL
+- **Low-Density Lipoprotein (LDL) - "Bad" Cholesterol**:
+  - Primary driver of coronary atherosclerosis and arterial plaque formation.
+  - Optimal: < 100 mg/dL
+  - Near Optimal: 100 - 129 mg/dL
+  - Borderline High: 130 - 159 mg/dL
+  - High: 160 - 189 mg/dL
+  - Very High: >= 190 mg/dL
+- **Triglycerides**:
+  - Normal: < 150 mg/dL
+  - Borderline High: 150 - 199 mg/dL
+  - High: 200 - 499 mg/dL
+  - Very High: >= 500 mg/dL (High risk for acute pancreatitis)
+- **Very Low-Density Lipoprotein (VLDL)**: Normal 5 - 30 mg/dL (calculated as Triglycerides / 5 when TG < 400 mg/dL).
+- **Cholesterol / HDL Ratio**: Target < 4.5; ratios > 5.0 correlate with elevated ischemic heart disease risk.

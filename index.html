@@ -1,0 +1,837 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ApexPath Diagnostics | Pathology Management & AI Assistant</title>
+    <meta name="description" content="State-of-the-art pathology laboratory with AI-powered RAG assistant, automated sample tracking, and digital report generation.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Marked.js for markdown rendering -->
+    <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+    <link rel="stylesheet" href="static/css/styles.css">
+</head>
+<body>
+    <!-- Top Announcement Bar -->
+    <div class="top-bar">
+        <div class="container top-bar-content">
+            <div class="contact-info">
+                <span><i class="fa-solid fa-phone"></i> +1 (800) 555-PATH (7284)</span>
+                <span><i class="fa-solid fa-envelope"></i> care@apexpathlab.com</span>
+                <span><i class="fa-solid fa-clock"></i> 24/7 Emergency Diagnostics & AI Clinical Helpdesk</span>
+            </div>
+            <div class="top-links">
+                <span class="badge-accredited"><i class="fa-solid fa-brain"></i> RAG Vector AI + OpenRouter LLM Active</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- Main Navigation Header -->
+    <header class="main-header" id="header">
+        <div class="container nav-container">
+            <a href="#" class="brand-logo" onclick="switchTab('home')">
+                <div class="logo-icon"><i class="fa-solid fa-dna"></i></div>
+                <div class="logo-text">
+                    <span class="brand-title">ApexPath</span>
+                    <span class="brand-subtitle">Diagnostics & AI Lab</span>
+                </div>
+            </a>
+
+            <nav class="nav-menu" id="navMenu">
+                <a href="#home" class="nav-link active" onclick="switchTab('home')"><i class="fa-solid fa-house"></i> Home</a>
+                <a href="#tests" class="nav-link" onclick="switchTab('tests')"><i class="fa-solid fa-vial-virus"></i> Test Catalog</a>
+                <a href="#booking" class="nav-link" onclick="switchTab('booking')"><i class="fa-solid fa-calendar-check"></i> Book Test</a>
+                <a href="#tracking" class="nav-link" onclick="switchTab('tracking')"><i class="fa-solid fa-truck-medical"></i> Track Sample</a>
+                <a href="#reports" class="nav-link" onclick="switchTab('reports')"><i class="fa-solid fa-file-medical"></i> Download Reports</a>
+                <a href="#ai" class="nav-link ai-nav-link" onclick="switchTab('ai')"><i class="fa-solid fa-brain"></i> AI Assistant</a>
+                <a href="#portal" class="nav-link staff-link" onclick="switchTab('portal')"><i class="fa-solid fa-user-doctor"></i> Lab Staff Portal</a>
+            </nav>
+
+            <div class="nav-actions">
+                <button class="btn btn-primary" onclick="switchTab('ai')">
+                    <i class="fa-solid fa-comments"></i> Ask AI Assistant
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- MAIN CONTENT CONTAINER WITH DYNAMIC VIEWS -->
+    <main id="mainContent">
+
+        <!-- VIEW 1: HOME PAGE -->
+        <section id="view-home" class="view-section active">
+            <!-- Hero Section -->
+            <div class="hero-section">
+                <div class="container hero-grid">
+                    <div class="hero-content">
+                        <div class="hero-tag"><i class="fa-solid fa-brain"></i> AI-Powered RAG Pathology Assistant</div>
+                        <h1 class="hero-title">Precision Diagnostics & <span class="text-gradient">Intelligent AI Support</span></h1>
+                        <p class="hero-desc">Explore fully automated diagnostic workflows with instant digital reports, contactless home collection, and an AI Pathology Assistant grounded in clinical guidelines.</p>
+                        
+                        <div class="hero-cta-group">
+                            <button class="btn btn-primary btn-lg" onclick="switchTab('booking')">
+                                <i class="fa-solid fa-calendar-plus"></i> Book a Test Online
+                            </button>
+                            <button class="btn btn-ai btn-lg" onclick="switchTab('ai')">
+                                <i class="fa-solid fa-wand-magic-sparkles"></i> Consult AI Assistant
+                            </button>
+                            <button class="btn btn-outline btn-lg" onclick="switchTab('tracking')">
+                                <i class="fa-solid fa-magnifying-glass"></i> Track Sample
+                            </button>
+                        </div>
+
+                        <div class="hero-stats">
+                            <div class="stat-item">
+                                <h3>500+</h3>
+                                <p>Specialized Tests</p>
+                            </div>
+                            <div class="stat-item">
+                                <h3>FAISS RAG</h3>
+                                <p>Vector Knowledge</p>
+                            </div>
+                            <div class="stat-item">
+                                <h3>2 Hours</h3>
+                                <p>Fast Turnaround</p>
+                            </div>
+                            <div class="stat-item">
+                                <h3>OpenRouter</h3>
+                                <p>LLM Connected</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="hero-card-panel">
+                        <div class="quick-action-card">
+                            <div class="card-header-bar">
+                                <i class="fa-solid fa-bolt"></i>
+                                <span>Fast Track Medical Services</span>
+                            </div>
+                            <div class="action-tile" onclick="switchTab('ai')">
+                                <div class="tile-icon bg-purple"><i class="fa-solid fa-brain"></i></div>
+                                <div class="tile-info">
+                                    <h4>AI Pathology Assistant (RAG)</h4>
+                                    <p>Ask test questions, reference ranges & clinical interpretations</p>
+                                </div>
+                                <i class="fa-solid fa-chevron-right"></i>
+                            </div>
+
+                            <div class="action-tile" onclick="switchTab('tests')">
+                                <div class="tile-icon bg-blue"><i class="fa-solid fa-flask"></i></div>
+                                <div class="tile-info">
+                                    <h4>Explore Test Menu</h4>
+                                    <p>Find blood, urine, molecular & biopsy tests</p>
+                                </div>
+                                <i class="fa-solid fa-chevron-right"></i>
+                            </div>
+
+                            <div class="action-tile" onclick="switchTab('booking')">
+                                <div class="tile-icon bg-teal"><i class="fa-solid fa-house-medical"></i></div>
+                                <div class="tile-info">
+                                    <h4>Book Home Collection</h4>
+                                    <p>Certified phlebotomist arrives at your doorstep</p>
+                                </div>
+                                <i class="fa-solid fa-chevron-right"></i>
+                            </div>
+
+                            <div class="action-tile" onclick="switchTab('reports')">
+                                <div class="tile-icon bg-emerald"><i class="fa-solid fa-file-pdf"></i></div>
+                                <div class="tile-info">
+                                    <h4>Download e-Report</h4>
+                                    <p>Instant PDF download with verified doctor sign-off</p>
+                                </div>
+                                <i class="fa-solid fa-chevron-right"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Features Highlights -->
+            <div class="section-features container">
+                <div class="section-heading text-center">
+                    <span class="sub-badge">Why Choose ApexPath</span>
+                    <h2>Comprehensive Pathology & AI Infrastructure</h2>
+                    <p>Designed to deliver clinical excellence through robotics, automated analyzers, and certified pathologists.</p>
+                </div>
+
+                <div class="features-grid">
+                    <div class="feature-card">
+                        <div class="f-icon"><i class="fa-solid fa-brain"></i></div>
+                        <h3>RAG-Grounded AI Assistant</h3>
+                        <p>Retrieves evidence-based clinical guides and answers complex diagnostic inquiries with source citations.</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="f-icon"><i class="fa-solid fa-vials"></i></div>
+                        <h3>Fully Automated Analyzers</h3>
+                        <p>Eliminating human handling error with barcoded, closed-tube sample processing systems.</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="f-icon"><i class="fa-solid fa-file-signature"></i></div>
+                        <h3>MD Pathologist Signed</h3>
+                        <p>Every clinical report is cross-verified and digitally certified by accredited senior pathologists.</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="f-icon"><i class="fa-solid fa-qrcode"></i></div>
+                        <h3>QR Code Verification</h3>
+                        <p>Tamper-proof digital reports verifiable anywhere in the world by scanning the unique QR code.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Popular Packages Showcase -->
+            <div class="popular-packages container">
+                <div class="section-heading flex-between">
+                    <div>
+                        <span class="sub-badge">Preventive Health</span>
+                        <h2>Most Popular Diagnostic Packages</h2>
+                    </div>
+                    <button class="btn btn-outline" onclick="switchTab('tests')">View All Tests <i class="fa-solid fa-arrow-right"></i></button>
+                </div>
+
+                <div class="packages-grid" id="featuredPackagesList">
+                    <!-- Injected dynamically via JavaScript -->
+                </div>
+            </div>
+        </section>
+
+
+        <!-- VIEW 2: AI PATHOLOGY ASSISTANT (RAG + LLM CHATBOT) -->
+        <section id="view-ai" class="view-section">
+            <div class="container page-header">
+                <div class="section-heading flex-between">
+                    <div>
+                        <span class="sub-badge"><i class="fa-solid fa-brain"></i> RAG Knowledge Retrieval</span>
+                        <h2>AI Pathology Information Assistant</h2>
+                        <p>Ask clinical questions regarding diagnostic tests, reference intervals, fasting guidelines, and specimen protocols.</p>
+                    </div>
+                    <div class="ai-status-pill" id="aiStatusPill">
+                        <span class="status-dot online"></span>
+                        <span id="aiModelBadgeText">Loading Vector Store...</span>
+                    </div>
+                </div>
+
+                <!-- Main AI Workspace Grid -->
+                <div class="ai-workspace-grid">
+                    
+                    <!-- Left: Chat Interface -->
+                    <div class="chat-wrapper-card">
+                        <!-- Medical Disclaimer Header Banner -->
+                        <div class="ai-disclaimer-banner">
+                            <i class="fa-solid fa-triangle-exclamation"></i>
+                            <div>
+                                <strong>Clinical Reference Notice:</strong> This assistant provides information retrieved from laboratory reference documents for educational and informational purposes only. It does <em>not</em> provide medical diagnosis or replace consulting a licensed physician.
+                            </div>
+                        </div>
+
+                        <!-- Chat Messages Thread -->
+                        <div class="chat-messages-container" id="chatMessages">
+                            <!-- Welcome Bot Message -->
+                            <div class="chat-msg bot-msg">
+                                <div class="msg-avatar"><i class="fa-solid fa-robot"></i></div>
+                                <div class="msg-bubble">
+                                    <div class="msg-sender-meta">
+                                        <span class="sender-name">ApexPath AI Assistant</span>
+                                        <span class="rag-tag"><i class="fa-solid fa-database"></i> Vector RAG Grounded</span>
+                                    </div>
+                                    <div class="msg-body">
+                                        <p>Hello! I am your <strong>ApexPath AI Assistant</strong>. I am trained on pathology reference guidelines, blood test parameters, reference intervals, and specimen handling protocols.</p>
+                                        <p>How can I assist you with your diagnostic test questions today?</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Suggested Query Prompts -->
+                        <div class="chat-suggestions">
+                            <span class="sugg-label"><i class="fa-solid fa-lightbulb"></i> Suggested topics:</span>
+                            <div class="sugg-chips-row">
+                                <button class="sugg-chip" onclick="sendSuggestedQuery('What does elevated eosinophils mean in a CBC test?')">Elevated Eosinophils in CBC</button>
+                                <button class="sugg-chip" onclick="sendSuggestedQuery('Explain LDL vs HDL cholesterol ranges and cardiovascular risk')">LDL vs HDL Cholesterol</button>
+                                <button class="sugg-chip" onclick="sendSuggestedQuery('What are the fasting rules for a lipid profile and glucose test?')">Fasting Rules</button>
+                                <button class="sugg-chip" onclick="sendSuggestedQuery('What is the difference between AST (SGOT) and ALT (SGPT) in LFT?')">AST vs ALT in LFT</button>
+                                <button class="sugg-chip" onclick="sendSuggestedQuery('Which Vacutainer color tube is used for HbA1c and CBC?')">Vacutainer Tube Colors</button>
+                            </div>
+                        </div>
+
+                        <!-- Chat Input Bar -->
+                        <div class="chat-input-bar">
+                            <form id="aiChatForm" onsubmit="handleChatSubmit(event)" style="display: flex; width: 100%; gap: 10px;">
+                                <input type="text" id="chatInput" placeholder="Ask anything about pathology tests, normal ranges, sample prep..." autocomplete="off">
+                                <button type="submit" class="btn btn-primary" id="btnSendChat">
+                                    <i class="fa-solid fa-paper-plane"></i> Send
+                                </button>
+                            </form>
+                        </div>
+                    </div>
+
+                    <!-- Right: Knowledge Base & Document Uploader Panel -->
+                    <div class="ai-sidebar-card">
+                        
+                        <!-- RAG Pipeline Status -->
+                        <div class="sidebar-block">
+                            <h4><i class="fa-solid fa-server"></i> Vector Knowledge Base</h4>
+                            <div class="rag-metrics-box">
+                                <div class="metric-row">
+                                    <span>Vector Backend:</span>
+                                    <strong id="statVectorEngine">FAISS (IndexFlatIP)</strong>
+                                </div>
+                                <div class="metric-row">
+                                    <span>Indexed Documents:</span>
+                                    <strong id="statDocCount">5 Guides</strong>
+                                </div>
+                                <div class="metric-row">
+                                    <span>Total Text Chunks:</span>
+                                    <strong id="statChunkCount">30 Chunks</strong>
+                                </div>
+                                <div class="metric-row">
+                                    <span>OpenRouter LLM:</span>
+                                    <strong id="statLLMModel">openai/gpt-4o-mini</strong>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Document Upload & Ingestion -->
+                        <div class="sidebar-block">
+                            <h4><i class="fa-solid fa-file-arrow-up"></i> Upload Pathology Document</h4>
+                            <p class="sidebar-subtext">Upload new clinical PDFs, guidelines, or reference notes to expand the RAG vector index in real time.</p>
+                            
+                            <form id="docUploadForm" onsubmit="handleDocumentUpload(event)">
+                                <div class="file-dropzone" onclick="document.getElementById('docFileInput').click()">
+                                    <i class="fa-solid fa-cloud-arrow-up fa-2x"></i>
+                                    <span id="uploadLabel">Click or drop PDF / TXT / MD file here</span>
+                                    <input type="file" id="docFileInput" accept=".pdf,.txt,.md,.csv" style="display: none;" onchange="updateFileSelection(this)">
+                                </div>
+                                <button type="submit" class="btn btn-outline btn-block btn-sm" id="btnUploadDoc" style="margin-top: 10px;">
+                                    <i class="fa-solid fa-upload"></i> Parse & Index into Vector Store
+                                </button>
+                            </form>
+                        </div>
+
+                        <!-- Active Document Repository List -->
+                        <div class="sidebar-block">
+                            <div class="flex-between" style="margin-bottom: 8px;">
+                                <h4><i class="fa-solid fa-book-medical"></i> Reference Library</h4>
+                                <button class="btn-text" onclick="reindexKnowledgeBase()" title="Re-scan and reindex all documents">
+                                    <i class="fa-solid fa-arrows-rotate"></i> Reindex
+                                </button>
+                            </div>
+                            <div class="doc-list-scroll" id="docRepositoryList">
+                                <!-- Populated dynamically -->
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- VIEW 3: TEST CATALOG -->
+        <section id="view-tests" class="view-section">
+            <div class="container page-header">
+                <div class="section-heading">
+                    <span class="sub-badge">Diagnostic Test Directory</span>
+                    <h2>Comprehensive Test Menu & Profiles</h2>
+                    <p>Search over 500+ diagnostic blood tests, biochemical profiles, and preventive wellness checkups.</p>
+                </div>
+
+                <!-- Search & Filters -->
+                <div class="catalog-filters">
+                    <div class="search-box">
+                        <i class="fa-solid fa-magnifying-glass"></i>
+                        <input type="text" id="testSearchInput" placeholder="Search by test name, e.g., 'CBC', 'Lipid', 'Thyroid', 'Vitamin D'..." oninput="filterTests()">
+                    </div>
+                    <div class="category-tabs">
+                        <button class="cat-pill active" onclick="filterCategory('All')">All Tests</button>
+                        <button class="cat-pill" onclick="filterCategory('Hematology')">Hematology</button>
+                        <button class="cat-pill" onclick="filterCategory('Biochemistry')">Biochemistry</button>
+                        <button class="cat-pill" onclick="filterCategory('Thyroid & Hormones')">Thyroid & Hormones</button>
+                        <button class="cat-pill" onclick="filterCategory('Diabetes')">Diabetes</button>
+                        <button class="cat-pill" onclick="filterCategory('Microbiology')">Microbiology</button>
+                        <button class="cat-pill" onclick="filterCategory('Wellness Packages')">Wellness Packages</button>
+                    </div>
+                </div>
+
+                <!-- Test Cards Grid -->
+                <div class="test-cards-grid" id="testsGrid">
+                    <!-- Populated dynamically via JS API -->
+                </div>
+            </div>
+        </section>
+
+
+        <!-- VIEW 4: BOOK TEST / APPOINTMENT -->
+        <section id="view-booking" class="view-section">
+            <div class="container page-header">
+                <div class="section-heading text-center">
+                    <span class="sub-badge">Easy Online Booking</span>
+                    <h2>Book a Diagnostic Test or Home Collection</h2>
+                    <p>Schedule your lab test in less than 2 minutes. Get instant confirmation and sample barcode ID.</p>
+                </div>
+
+                <div class="booking-wrapper">
+                    <!-- Form Side -->
+                    <div class="booking-form-card">
+                        <form id="appointmentForm" onsubmit="handleBookingSubmit(event)">
+                            <div class="form-step-title"><i class="fa-solid fa-user"></i> 1. Patient Information</div>
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="pName">Full Name *</label>
+                                    <input type="text" id="pName" required placeholder="e.g. John Doe">
+                                </div>
+                                <div class="form-group">
+                                    <label for="pAge">Age & Gender *</label>
+                                    <div class="input-split">
+                                        <input type="number" id="pAge" required placeholder="Age" min="1" max="120" style="width: 45%;">
+                                        <select id="pGender" required style="width: 55%;">
+                                            <option value="Male">Male</option>
+                                            <option value="Female">Female</option>
+                                            <option value="Other">Other</option>
+                                        </select>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="pPhone">Phone Number *</label>
+                                    <input type="tel" id="pPhone" required placeholder="e.g. +1 234 567 8900">
+                                </div>
+                                <div class="form-group">
+                                    <label for="pEmail">Email Address (for e-Report) *</label>
+                                    <input type="email" id="pEmail" required placeholder="john.doe@example.com">
+                                </div>
+                            </div>
+
+                            <div class="form-step-title"><i class="fa-solid fa-vial"></i> 2. Select Diagnostic Tests</div>
+                            <div class="form-group">
+                                <label>Choose Tests to Include in this Booking:</label>
+                                <div class="test-selector-list" id="testCheckboxList">
+                                    <!-- Populated via Flask API -->
+                                </div>
+                            </div>
+
+                            <div class="form-step-title"><i class="fa-solid fa-location-dot"></i> 3. Collection Mode & Schedule</div>
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label>Sample Collection Type *</label>
+                                    <div class="radio-toggle-group">
+                                        <label class="radio-pill">
+                                            <input type="radio" name="collectionType" value="Home Collection" checked onchange="toggleAddressField(true)">
+                                            <span><i class="fa-solid fa-house"></i> Home Collection (Free)</span>
+                                        </label>
+                                        <label class="radio-pill">
+                                            <input type="radio" name="collectionType" value="Lab Visit" onchange="toggleAddressField(false)">
+                                            <span><i class="fa-solid fa-hospital"></i> Walk-in Lab Visit</span>
+                                        </label>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="form-group" id="addressGroup">
+                                <label for="pAddress">Pickup Address & Landmark *</label>
+                                <textarea id="pAddress" rows="2" placeholder="Full residential address for phlebotomist visit..."></textarea>
+                            </div>
+
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="bDate">Preferred Date *</label>
+                                    <input type="date" id="bDate" required>
+                                </div>
+                                <div class="form-group">
+                                    <label for="bSlot">Time Slot *</label>
+                                    <select id="bSlot" required>
+                                        <option value="07:00 AM - 08:30 AM (Fasting)">07:00 AM - 08:30 AM (Fasting)</option>
+                                        <option value="08:30 AM - 10:00 AM (Fasting)">08:30 AM - 10:00 AM (Fasting)</option>
+                                        <option value="10:00 AM - 12:00 PM">10:00 AM - 12:00 PM</option>
+                                        <option value="02:00 PM - 04:00 PM">02:00 PM - 04:00 PM</option>
+                                        <option value="05:00 PM - 07:00 PM">05:00 PM - 07:00 PM</option>
+                                    </select>
+                                </div>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="referDoctor">Referring Doctor (Optional)</label>
+                                <input type="text" id="referDoctor" placeholder="Dr. Robert Davis, MD / Self">
+                            </div>
+
+                            <button type="submit" class="btn btn-primary btn-block btn-lg">
+                                <i class="fa-solid fa-check-circle"></i> Confirm Appointment & Generate Token
+                            </button>
+                        </form>
+                    </div>
+
+                    <!-- Summary & Order Preview Side -->
+                    <div class="booking-summary-card">
+                        <h3><i class="fa-solid fa-receipt"></i> Booking Summary</h3>
+                        <div class="selected-tests-list" id="selectedTestsPreview">
+                            <p class="text-muted">No tests selected yet. Please check tests from the list.</p>
+                        </div>
+                        <div class="summary-breakdown">
+                            <div class="summary-line">
+                                <span>Subtotal</span>
+                                <span id="summarySubtotal">$0.00</span>
+                            </div>
+                            <div class="summary-line">
+                                <span>Home Collection Fee</span>
+                                <span class="text-emerald font-bold">FREE</span>
+                            </div>
+                            <div class="summary-line">
+                                <span>Digital Report Delivery</span>
+                                <span class="text-emerald font-bold">INCLUDED</span>
+                            </div>
+                            <div class="summary-divider"></div>
+                            <div class="summary-line total-line">
+                                <span>Total Amount</span>
+                                <span id="summaryTotal">$0.00</span>
+                            </div>
+                        </div>
+
+                        <div class="info-alert">
+                            <i class="fa-solid fa-circle-info"></i>
+                            <div>
+                                <strong>Fasting Instructions:</strong> For lipid & fasting blood sugar tests, maintain 8-10 hours overnight fasting prior to morning collection.
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- VIEW 5: TRACK SAMPLE STATUS -->
+        <section id="view-tracking" class="view-section">
+            <div class="container page-header">
+                <div class="section-heading text-center">
+                    <span class="sub-badge">Live Sample Tracker</span>
+                    <h2>Track Your Pathology Sample Status</h2>
+                    <p>Enter your Booking ID or Sample Barcode to see live laboratory stages and testing progress.</p>
+                </div>
+
+                <div class="tracking-search-bar">
+                    <div class="search-input-wrapper">
+                        <i class="fa-solid fa-barcode"></i>
+                        <input type="text" id="trackInput" placeholder="Enter Booking ID (e.g. APX-9101, APX-9102, or your generated ID)...">
+                    </div>
+                    <button class="btn btn-primary" onclick="trackSample()">
+                        <i class="fa-solid fa-magnifying-glass"></i> Track Live
+                    </button>
+                </div>
+
+                <!-- Quick Samples Demo Pills -->
+                <div class="sample-pills-row">
+                    <span>Try sample demo IDs:</span>
+                    <button class="pill-btn" onclick="quickTrack('APX-9101')">APX-9101 (Ready & Verified)</button>
+                    <button class="pill-btn" onclick="quickTrack('APX-9102')">APX-9102 (Processing)</button>
+                    <button class="pill-btn" onclick="quickTrack('APX-9103')">APX-9103 (Sample Collected)</button>
+                </div>
+
+                <!-- Tracking Results Box -->
+                <div id="trackingResultBox" class="tracking-result-card" style="display: none;">
+                    <div class="result-header">
+                        <div>
+                            <span class="badge-status" id="trackStatusBadge">In Progress</span>
+                            <h3 id="trackPatientName">Patient: Jane Smith</h3>
+                            <p class="text-muted" id="trackDetails">Tests: Complete Blood Count (CBC) | Booking Ref: APX-9101</p>
+                        </div>
+                        <div class="qr-placeholder">
+                            <i class="fa-solid fa-qrcode fa-3x"></i>
+                            <span id="trackBarcodeText">APX-9101</span>
+                        </div>
+                    </div>
+
+                    <!-- Step Progression Bar -->
+                    <div class="stepper-horizontal">
+                        <div class="step-node" id="step-1">
+                            <div class="step-circle"><i class="fa-solid fa-calendar-check"></i></div>
+                            <div class="step-label">Booked</div>
+                            <div class="step-time" id="time-step-1">Confirmed</div>
+                        </div>
+                        <div class="step-connector" id="conn-1"></div>
+
+                        <div class="step-node" id="step-2">
+                            <div class="step-circle"><i class="fa-solid fa-syringe"></i></div>
+                            <div class="step-label">Sample Collected</div>
+                            <div class="step-time" id="time-step-2">Phlebotomist</div>
+                        </div>
+                        <div class="step-connector" id="conn-2"></div>
+
+                        <div class="step-node" id="step-3">
+                            <div class="step-circle"><i class="fa-solid fa-building-circle-check"></i></div>
+                            <div class="step-label">Received in Lab</div>
+                            <div class="step-time" id="time-step-3">Centrifuged</div>
+                        </div>
+                        <div class="step-connector" id="conn-3"></div>
+
+                        <div class="step-node" id="step-4">
+                            <div class="step-circle"><i class="fa-solid fa-microscope"></i></div>
+                            <div class="step-label">Analysis / Testing</div>
+                            <div class="step-time" id="time-step-4">Automated Analyzer</div>
+                        </div>
+                        <div class="step-connector" id="conn-4"></div>
+
+                        <div class="step-node" id="step-5">
+                            <div class="step-circle"><i class="fa-solid fa-user-doctor"></i></div>
+                            <div class="step-label">Doctor Verified</div>
+                            <div class="step-time" id="time-step-5">MD Pathologist</div>
+                        </div>
+                        <div class="step-connector" id="conn-5"></div>
+
+                        <div class="step-node" id="step-6">
+                            <div class="step-circle"><i class="fa-solid fa-file-circle-check"></i></div>
+                            <div class="step-label">Report Ready</div>
+                            <div class="step-time" id="time-step-6">Download Available</div>
+                        </div>
+                    </div>
+
+                    <div class="result-footer" id="trackFooterAction">
+                        <!-- Dynamic Report download button if ready -->
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- VIEW 6: DIGITAL LAB REPORT VIEWER -->
+        <section id="view-reports" class="view-section">
+            <div class="container page-header">
+                <div class="section-heading text-center">
+                    <span class="sub-badge">Official Clinical Reports</span>
+                    <h2>Download & Inspect Verified Diagnostic Reports</h2>
+                    <p>Access authentic, tamper-proof electronic pathology reports with reference ranges and abnormal flag indicators.</p>
+                </div>
+
+                <div class="report-lookup-box">
+                    <div class="form-row">
+                        <div class="form-group" style="flex: 2;">
+                            <label>Booking ID or Report Barcode Number:</label>
+                            <input type="text" id="reportLookupId" placeholder="e.g., APX-9101" value="APX-9101">
+                        </div>
+                        <div class="form-group" style="flex: 1; align-self: flex-end;">
+                            <button class="btn btn-primary btn-block" onclick="loadOfficialReport()">
+                                <i class="fa-solid fa-file-magnifying-glass"></i> View Report
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Authentic Printable Diagnostic Report Container -->
+                <div class="report-paper-sheet" id="reportSheet">
+                    <!-- Report Header -->
+                    <div class="report-letterhead">
+                        <div class="lab-brand-info">
+                            <div class="rep-logo"><i class="fa-solid fa-dna"></i> ApexPath Laboratories</div>
+                            <p>Department of Clinical Pathology & Molecular Diagnostics</p>
+                            <small>ISO 15189:2022 & NABL Accredited | Reg No: LAB-NY-49204</small>
+                        </div>
+                        <div class="report-qr-header">
+                            <i class="fa-solid fa-qrcode fa-3x"></i>
+                            <p>Scan to Verify Authenticity</p>
+                        </div>
+                    </div>
+
+                    <div class="report-divider"></div>
+
+                    <!-- Patient & Sample Metadata Grid -->
+                    <div class="report-patient-meta">
+                        <div class="meta-col">
+                            <div><strong>Patient Name:</strong> <span id="repPatientName">Jane Smith</span></div>
+                            <div><strong>Age / Gender:</strong> <span id="repAgeGender">34 Yrs / Female</span></div>
+                            <div><strong>Patient ID / Ref:</strong> <span id="repBookingId">APX-9101</span></div>
+                        </div>
+                        <div class="meta-col">
+                            <div><strong>Referred By:</strong> <span id="repDoctor">Dr. Robert Davis, MD</span></div>
+                            <div><strong>Sample Collected:</strong> <span id="repCollectionDate">2026-08-22 07:00 AM</span></div>
+                            <div><strong>Report Authorized:</strong> <span id="repAuthDate">2026-08-22 (Certified)</span></div>
+                        </div>
+                    </div>
+
+                    <!-- Report Test Table -->
+                    <div class="report-table-wrapper">
+                        <h4 class="report-test-title" id="repTestTitle">COMPLETE BLOOD COUNT (CBC) & HEMATOLOGY PROFILE</h4>
+                        <table class="report-table">
+                            <thead>
+                                <tr>
+                                    <th>Test Parameter</th>
+                                    <th>Observed Value</th>
+                                    <th>Units</th>
+                                    <th>Biological Reference Interval</th>
+                                    <th>Interpretation / Flag</th>
+                                </tr>
+                            </thead>
+                            <tbody id="reportBodyParams">
+                                <!-- Test parameters populated dynamically -->
+                            </tbody>
+                        </table>
+                    </div>
+
+                    <!-- Clinical Notes & Doctor Signoff -->
+                    <div class="report-footer-section">
+                        <div class="report-interpretation">
+                            <h5>Clinical Interpretation / Notes:</h5>
+                            <p id="repNotes">All parameters within normal therapeutic boundaries. Mild eosinophilia noted, clinical correlation recommended.</p>
+                        </div>
+
+                        <div class="signatures-row">
+                            <div class="sign-block">
+                                <div class="sign-name">Sarah Jenkins, B.Sc MLT</div>
+                                <div class="sign-title">Senior Medical Technologist</div>
+                            </div>
+                            <div class="sign-block">
+                                <div class="doctor-seal">
+                                    <i class="fa-solid fa-certificate"></i> VERIFIED & CERTIFIED
+                                </div>
+                                <div class="sign-name" id="repDocSignName">Dr. Marcus Vance, MD, FRCPath</div>
+                                <div class="sign-title">Consultant Pathologist (Lic: #PATH-8891)</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Action Bar to Print / Download -->
+                    <div class="report-print-actions no-print">
+                        <button class="btn btn-primary" onclick="window.print()">
+                            <i class="fa-solid fa-print"></i> Print Official Report (PDF)
+                        </button>
+                        <button class="btn btn-outline" onclick="copyReportShareLink()">
+                            <i class="fa-solid fa-share-nodes"></i> Share Report Link
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- VIEW 7: LAB TECHNICIAN & PATHOLOGIST PORTAL (ADMIN / STAFF) -->
+        <section id="view-portal" class="view-section">
+            <div class="container page-header">
+                <div class="section-heading flex-between">
+                    <div>
+                        <span class="sub-badge">Laboratory Information System (LIS)</span>
+                        <h2>Lab Technician & Pathologist Management Workspace</h2>
+                        <p>Simulate real-time laboratory operations: update sample statuses, input test readings, and authorize digital signatures.</p>
+                    </div>
+                    <div class="staff-badge">
+                        <i class="fa-solid fa-user-shield"></i> Logged in as: <strong>Dr. Marcus Vance (Chief Pathologist)</strong>
+                    </div>
+                </div>
+
+                <!-- LIS Stats Cards -->
+                <div class="lis-stat-grid">
+                    <div class="lis-card">
+                        <div class="lis-icon bg-blue"><i class="fa-solid fa-inbox"></i></div>
+                        <div>
+                            <h3 id="statTotalBookings">3</h3>
+                            <p>Total Bookings</p>
+                        </div>
+                    </div>
+                    <div class="lis-card">
+                        <div class="lis-icon bg-amber"><i class="fa-solid fa-spinner"></i></div>
+                        <div>
+                            <h3 id="statInProgress">2</h3>
+                            <p>Samples Processing</p>
+                        </div>
+                    </div>
+                    <div class="lis-card">
+                        <div class="lis-icon bg-emerald"><i class="fa-solid fa-check-double"></i></div>
+                        <div>
+                            <h3 id="statCompleted">1</h3>
+                            <p>Reports Verified</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Worklist Management Table -->
+                <div class="worklist-card">
+                    <div class="worklist-header flex-between">
+                        <h3><i class="fa-solid fa-flask-vial"></i> Active Clinical Samples Worklist</h3>
+                        <button class="btn btn-outline btn-sm" onclick="resetBackendData()">
+                            <i class="fa-solid fa-arrows-rotate"></i> Reset Demo Records
+                        </button>
+                    </div>
+
+                    <div class="table-responsive">
+                        <table class="data-table">
+                            <thead>
+                                <tr>
+                                    <th>Booking Ref</th>
+                                    <th>Patient Details</th>
+                                    <th>Requested Tests</th>
+                                    <th>Collection Mode</th>
+                                    <th>Current Status</th>
+                                    <th>Workflow Actions</th>
+                                </tr>
+                            </thead>
+                            <tbody id="worklistTableBody">
+                                <!-- Populated dynamically from Flask backend API -->
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="main-footer">
+        <div class="container footer-grid">
+            <div class="footer-col">
+                <div class="brand-logo footer-logo">
+                    <div class="logo-icon"><i class="fa-solid fa-dna"></i></div>
+                    <div class="logo-text">
+                        <span class="brand-title">ApexPath</span>
+                        <span class="brand-subtitle">Diagnostics</span>
+                    </div>
+                </div>
+                <p class="footer-desc">Delivering high-accuracy clinical pathology, hematology, biochemistry, and molecular diagnostics with automated precision and AI-assisted clinical information.</p>
+            </div>
+
+            <div class="footer-col">
+                <h4>Quick Navigation</h4>
+                <ul class="footer-links">
+                    <li><a href="#home" onclick="switchTab('home')">Home</a></li>
+                    <li><a href="#ai" onclick="switchTab('ai')">AI Pathology Assistant</a></li>
+                    <li><a href="#tests" onclick="switchTab('tests')">Test Directory</a></li>
+                    <li><a href="#booking" onclick="switchTab('booking')">Book Home Collection</a></li>
+                    <li><a href="#tracking" onclick="switchTab('tracking')">Track Live Sample</a></li>
+                    <li><a href="#reports" onclick="switchTab('reports')">Download e-Report</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h4>Clinical Departments</h4>
+                <ul class="footer-links">
+                    <li>Clinical Biochemistry</li>
+                    <li>Hematology & Coagulation</li>
+                    <li>Immunology & Serology</li>
+                    <li>Microbiology & Culture</li>
+                    <li>Molecular Genomics & PCR</li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h4>Accreditations & Compliance</h4>
+                <div class="accreditation-badges">
+                    <div class="acc-tag"><i class="fa-solid fa-shield-check"></i> ISO 15189:2022 Certified</div>
+                    <div class="acc-tag"><i class="fa-solid fa-brain"></i> RAG AI Knowledge Base</div>
+                    <div class="acc-tag"><i class="fa-solid fa-award"></i> CAP Accredited Lab</div>
+                </div>
+                <p class="copyright-text">© 2026 ApexPath Diagnostics Inc. All rights reserved. (Flask + FAISS RAG + OpenRouter LLM)</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Toast Notification Container -->
+    <div id="toastNotification" class="toast-popup">
+        <i class="fa-solid fa-circle-check"></i>
+        <span id="toastMessage">Appointment successfully scheduled!</span>
+    </div>
+
+    <!-- Scripts (Static Flask Asset) -->
+    <script src="static/js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,38 @@
+# COMPLETE BLOOD COUNT (CBC) & HEMATOLOGY CLINICAL REFERENCE
+
+## 1. Overview of Complete Blood Count
+The Complete Blood Count (CBC) is a standard diagnostic panel that evaluates cellular components of circulating peripheral blood. It measures red blood cells (erythrocytes), white blood cells (leukocytes), and platelets (thrombocytes).
+
+## 2. Red Blood Cell Parameters & Reference Intervals
+- **Hemoglobin (Hb)**:
+  - Adult Males: 13.8 - 17.2 g/dL
+  - Adult Females: 12.0 - 15.5 g/dL
+  - *Clinical Significance*: Low hemoglobin indicates anemia (microcytic, normocytic, or macrocytic). High hemoglobin indicates polycythemia or hemoconcentration due to severe dehydration.
+- **Hematocrit (PCV / Packed Cell Volume)**:
+  - Adult Males: 40.7% - 50.3%
+  - Adult Females: 36.1% - 44.3%
+  - Represents the percentage of whole blood volume composed of erythrocytes.
+- **Red Blood Cell Count (RBC)**:
+  - Adult Males: 4.7 - 6.1 million cells/mcL
+  - Adult Females: 4.2 - 5.4 million cells/mcL
+- **Red Cell Indices (MCV, MCH, MCHC, RDW)**:
+  - **MCV (Mean Corpuscular Volume)**: 80 - 100 fL. MCV < 80 indicates microcytosis (Iron deficiency anemia, Thalassemia). MCV > 100 indicates macrocytosis (Vitamin B12 or Folate deficiency).
+  - **MCH (Mean Corpuscular Hemoglobin)**: 27 - 33 pg.
+  - **MCHC (Mean Corpuscular Hemoglobin Concentration)**: 32 - 36 g/dL.
+  - **RDW (Red Cell Distribution Width)**: 11.5% - 14.5%. Elevated RDW indicates anisocytosis (variability in red blood cell size).
+
+## 3. White Blood Cell Count & Differential
+- **Total Leukocyte Count (TLC / WBC)**: 4,000 - 11,000 cells/mcL (/µL).
+  - *Leukocytosis (WBC > 11,000)*: Bacterial infections, acute inflammation, tissue necrosis, leukemia, severe stress, or corticosteroid therapy.
+  - *Leukopenia (WBC < 4,000)*: Viral infections (e.g., Dengue, Influenza), bone marrow suppression, autoimmune conditions, or chemotherapy.
+- **Differential Leukocyte Count (DLC)**:
+  - **Neutrophils (40% - 70%)**: First responders to acute bacterial infection. A "left shift" indicates increased immature band forms.
+  - **Lymphocytes (20% - 40%)**: Elevated in viral infections (infectious mononucleosis, viral hepatitis) and lymphocytic leukemias.
+  - **Monocytes (2% - 8%)**: Elevated in chronic infections (tuberculosis, subacute bacterial endocarditis) and inflammatory bowel disease.
+  - **Eosinophils (1% - 6%)**: Elevated in allergic reactions (asthma, allergic rhinitis), parasitic infestations (helminths), and drug hypersensitivities.
+  - **Basophils (0.5% - 1%)**: Elevated in myeloproliferative disorders (Chronic Myeloid Leukemia - CML).
+
+## 4. Platelet Count & Coagulation Basics
+- **Platelet Count**: 150,000 - 450,000 /mcL (1.5 - 4.5 Lakh/cumm).
+  - *Thrombocytopenia (< 150,000)*: Risk of mucosal bleeding and petechiae. Causes: ITP, viral fever (Dengue), hypersplenism, sepsis, drug-induced.
+  - *Thrombocytosis (> 450,000)*: Reactive (infection, iron deficiency) or primary essential thrombocythemia.

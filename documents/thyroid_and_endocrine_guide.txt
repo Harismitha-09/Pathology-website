@@ -1,0 +1,20 @@
+# THYROID PROFILE & ENDOCRINE DIAGNOSTICS
+
+## 1. Thyroid Panel Components
+The thyroid gland regulates basal metabolic rate, thermogenesis, cardiac output, and lipid metabolism. Standard thyroid testing includes:
+- **TSH (Thyroid Stimulating Hormone / Thyrotropin)**: 0.35 - 4.94 µIU/mL (Primary screening parameter).
+- **Total T3 (Triiodothyronine)**: 80 - 200 ng/dL.
+- **Total T4 (Thyroxine)**: 4.8 - 11.6 µg/dL.
+- **Free T3 (FT3)**: 2.3 - 4.2 pg/mL.
+- **Free T4 (FT4)**: 0.8 - 1.8 ng/dL.
+
+## 2. Clinical Patterns & Diagnostic Interpretations
+- **Primary Hypothyroidism**: Elevated TSH (> 5.0 µIU/mL) with decreased FT4/T4. Common symptoms include lethargy, weight gain, cold intolerance, dry skin, constipation, and bradycardia. Common cause: Hashimoto's thyroiditis (Anti-TPO positive).
+- **Subclinical Hypothyroidism**: Elevated TSH (typically 5.0 - 10.0 µIU/mL) with normal FT4 levels.
+- **Primary Hyperthyroidism**: Suppressed TSH (< 0.1 µIU/mL) with elevated FT3/FT4. Symptoms include heat intolerance, tachycardia, tremor, weight loss despite increased appetite, and anxiety. Common cause: Graves' disease (TSH receptor antibodies).
+- **Secondary (Central) Hypothyroidism**: Low or inappropriately normal TSH with low FT4 due to pituitary or hypothalamic insufficiency.
+
+## 3. Pre-Analytical Recommendations
+- Fasting is not strictly mandatory, but early morning collection (07:00 AM - 09:00 AM) is recommended due to diurnal variation in TSH.
+- Patients taking Levothyroxine (T4 replacement) should ideally have their blood drawn prior to their morning dose or 4 hours after ingestion.
+- High doses of Biotin (Vitamin B7) supplements can interfere with competitive and immunometric immunoassay platforms, causing falsely high FT4 and falsely low TSH. Patients should discontinue high-dose biotin 48 hours prior to testing.
