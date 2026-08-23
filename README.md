@@ -1,6 +1,7 @@
 # 🧪 ApexPath Diagnostics - Pathology Laboratory Management System & AI Assistant (Flask + RAG + OpenRouter LLM)
 
-A full-stack, production-grade **Pathology Laboratory Management System and AI-Powered Clinical Information Assistant** built with **Python Flask**, **FAISS Vector Database**, **OpenRouter LLM**, and **SQLite**.
+A full-stack **Pathology Laboratory Management System and AI-Powered Clinical Information Assistant** built with **Python Flask**, **FAISS Vector Database**, **OpenRouter LLM**, and **SQLite**. The platform brings together patient management, diagnostic testing, laboratory bookings, sample tracking, test results, and AI-powered pathology information retrieval in one centralized application.
+
 
 ---
 
@@ -20,6 +21,15 @@ The pathology lab system is architected around **4 Key Operational Modules** and
 | - e-Report PDF & QR  | - Medical Disclaimers | - Auto-Result Generation| - Critical Alert Trigger|
 +--------------------------------------------------------------------------------------------------+
 ```
+## 🛠️ Technologies Used
+
+* **Frontend:** HTML, CSS, JavaScript
+* **Backend:** Python, Flask
+* **Database:** SQLite
+* **AI / RAG:** FAISS Vector Database, OpenRouter LLM
+* **Document Processing:** PDF, TXT, Markdown, CSV
+* **Version Control:** Git & GitHub
+
 
 ### 1. 🤖 AI Pathology Information Assistant (RAG + OpenRouter LLM)
 * **Evidence-Grounded Answers**: Retrieves semantic document chunks from the local vector database to answer queries regarding Complete Blood Count (CBC), Lipid Profiles, Thyroid Panels, Liver/Kidney Function Tests, Fasting Guidelines, and Specimen Handling.
@@ -306,3 +316,14 @@ http://127.0.0.1:5000/
 
 5. **Download & Print Official Report**:
    * Go to **Download Reports** ➔ Inspect verified parameters with **High/Low abnormality flags** ➔ Click **"Print Official Report (PDF)"**.
+---
+
+## 🔮 Future Enhancements
+
+* Secure user authentication and role-based access
+* Online payment integration
+* Advanced laboratory analytics dashboard
+* Automated email and SMS notifications
+* Cloud deployment
+* Enhanced AI-assisted pathology report analysis
+* Mobile-friendly patient and laboratory staff applications
