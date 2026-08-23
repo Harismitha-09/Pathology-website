@@ -1,1 +1,8 @@
-.vercel
+.vercel/
+.env
+__pycache__/
+*.pyc
+.rag_cache/
+pathology.db
+uploads/*
+!uploads/.gitkeep
